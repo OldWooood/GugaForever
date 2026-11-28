@@ -91,6 +91,7 @@ if (detailWidths.length === 0) {
                 class="detail-photo"
                 style={`--detail-ratio: ${guga.detailAspect ?? "4 / 5"}`}
               >
+                <span class="detail-photo__stamp" aria-hidden="true">✦</span>
                 <Image
                   src={guga.imageLarge}
                   alt={guga.detailAlt ?? guga.imageAlt}

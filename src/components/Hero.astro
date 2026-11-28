@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 
+import brandHead from "../assets/images/guga-brand-head.png";
 import milkDetail from "../assets/images/milk-1800.webp";
 import staysafeDetail from "../assets/images/staysafe-detail-1800.webp";
 import { gugas } from "../data/guga";
@@ -45,8 +46,17 @@ const milk = gugas.find((guga) => guga.id === "milk")!;
     </div>
 
     <figure class="photo photo--pair" data-visual aria-label="两只咕嘎的纪念照片">
-      <span class="photo__spark photo__spark--a" aria-hidden="true">✦</span>
       <span class="photo__spark photo__spark--b" aria-hidden="true">✦</span>
+      <span class="photo__mascot" aria-hidden="true">
+        <Image
+          src={brandHead}
+          alt=""
+          widths={[128, 192, 256]}
+          sizes="88px"
+          loading="eager"
+          decoding="async"
+        />
+      </span>
       <div class="photo__pair">
         <Image
           src={staysafeDetail}
