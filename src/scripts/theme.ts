@@ -31,7 +31,7 @@ function paintTheme(theme: string): void {
   }
 
   if (themeMeta) {
-    themeMeta.setAttribute("content", theme === "dark" ? "#101a20" : "#f6f7f2");
+    themeMeta.setAttribute("content", theme === "dark" ? "#152329" : "#fbf7ef");
   }
 }
 

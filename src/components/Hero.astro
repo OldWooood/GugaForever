@@ -44,8 +44,9 @@ const milk = gugas.find((guga) => guga.id === "milk")!;
       </div>
     </div>
 
-    <figure class="photo photo--pair" aria-label="两只咕嘎的纪念照片">
-      <span class="tape" aria-hidden="true"></span>
+    <figure class="photo photo--pair" data-visual aria-label="两只咕嘎的纪念照片">
+      <span class="photo__spark photo__spark--a" aria-hidden="true">✦</span>
+      <span class="photo__spark photo__spark--b" aria-hidden="true">✦</span>
       <div class="photo__pair">
         <Image
           src={staysafeDetail}
@@ -70,7 +71,7 @@ const milk = gugas.find((guga) => guga.id === "milk")!;
     <div class="hero__facts">
       <div><span>收录</span><strong>3 只咕嘎</strong></div>
       <div><span>停更</span><strong>2026.09–10</strong></div>
-      <div><span>最近毕业</span><strong>2026.10.23</strong></div>
+      <div><span>毕业于</span><strong>2026.10.23</strong></div>
     </div>
     </div>
   </div>

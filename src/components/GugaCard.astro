@@ -41,7 +41,7 @@ if (imageWidths.length === 0) {
   data-search={searchText}
   hidden={hidden}
 >
-  <div class="guga-card__media" style={`--pos: ${guga.imagePosition ?? "50% 50%"}`}>
+  <div class="guga-card__media" data-visual style={`--pos: ${guga.imagePosition ?? "50% 50%"}`}>
     <Image
       src={guga.image}
       alt={guga.imageAlt}
@@ -50,7 +50,6 @@ if (imageWidths.length === 0) {
       loading="lazy"
       decoding="async"
     />
-    <span class="tape" aria-hidden="true"></span>
   </div>
   <div class="guga-card__body">
     <div class="guga-card__meta">
@@ -65,7 +64,9 @@ if (imageWidths.length === 0) {
       <Icon name="bilibili" size={15} />
       B站 @{guga.handle}
     </p>
-    <p class="traits">{guga.traits.join(" / ")}</p>
+    <ul class="traits" aria-label="特点">
+      {guga.traits.map((trait) => <li>{trait}</li>)}
+    </ul>
     <span class="card-link">翻开档案 <Icon name="arrow-up-right" size={16} /></span>
   </div>
 </a>
