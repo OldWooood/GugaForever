@@ -13,11 +13,14 @@ const milk = gugas.find((guga) => guga.id === "milk")!;
 ---
 
 <section class="hero" data-enter aria-labelledby="heroTitle">
+  <span class="hero__doodle hero__doodle--heart" aria-hidden="true">♥</span>
+  <span class="hero__doodle hero__doodle--star" aria-hidden="true">✦</span>
+  <span class="hero__doodle hero__doodle--spark" aria-hidden="true">✧</span>
   <div class="wrap">
     <div class="hero-text hero__inner">
     <div class="hero__copy">
       <p class="eyebrow">
-        <Icon name="snowflake" size={16} />
+        <Icon name="heart" size={15} />
         B站 · 非官方粉丝档案
       </p>
       <h1 id="heroTitle">B站停更咕嘎<br /><span class="mark">纪念档案</span></h1>
@@ -46,7 +49,8 @@ const milk = gugas.find((guga) => guga.id === "milk")!;
     </div>
 
     <figure class="photo photo--pair" data-visual aria-label="两只咕嘎的纪念照片">
-      <span class="photo__spark photo__spark--b" aria-hidden="true">✦</span>
+      <span class="photo__spark photo__spark--b" aria-hidden="true">♥</span>
+      <span class="photo__note" aria-hidden="true">想你啦 <b>♡</b></span>
       <span class="photo__mascot" aria-hidden="true">
         <Image
           src={brandHead}

@@ -45,7 +45,8 @@ npm run preview   # 预览 dist/ 里的构建结果
 - `src/pages/robots.txt.ts`、`src/pages/sitemap.xml.ts`：搜索引擎文件和站点地图
 - `src/components/`：页头、页脚、卡片、首屏、档案列表等组件
 - `src/data/guga.ts`：所有档案数据
-- `src/styles/global.css`：样式、浅色和深色主题
+- `src/styles/global.css`：基础样式、浅色和深色主题
+- `src/styles/kawaii.css`：草莓牛奶贴纸视觉层，最后加载并覆盖前面的样式
 - `src/assets/images/`：构建时交给 Astro 优化的封面和画面
 - `src/assets/fonts/xiaolai.woff2`：小赖字体子集
 - `src/icons/sprite.svg`：导航和界面图标
