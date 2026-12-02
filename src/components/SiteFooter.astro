@@ -3,6 +3,7 @@ import { Image } from "astro:assets";
 
 import brandHead from "../assets/images/guga-brand-head.png";
 import { SITE } from "../config";
+import { gugas } from "../data/guga";
 import { url } from "../utils/url";
 import Icon from "./Icon.astro";
 ---
@@ -16,7 +17,7 @@ import Icon from "./Icon.astro";
         咕嘎永远
       </p>
       <h2 id="closeTitle">想Ta们的时候，<br />就来坐一会儿。</h2>
-      <p class="footer__close-line">3 只咕嘎的档案都在这里，随时可以回来看看。</p>
+      <p class="footer__close-line">{gugas.length} 只咕嘎的档案都在这里，随时可以回来看看。</p>
       <a class="btn btn--primary" href={url("/#archive")}>
         翻翻毕业档案
         <Icon name="arrow-down" size={18} />

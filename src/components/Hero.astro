@@ -10,6 +10,15 @@ import Icon from "./Icon.astro";
 
 const staysafe = gugas.find((guga) => guga.id === "staysafe")!;
 const milk = gugas.find((guga) => guga.id === "milk")!;
+
+const sortedByDate = [...gugas].sort((a, b) => a.date.localeCompare(b.date));
+const firstMonth = sortedByDate[0].dateLabel.slice(0, 7);
+const lastGuga = sortedByDate[sortedByDate.length - 1];
+const lastMonth = lastGuga.dateLabel.slice(0, 7);
+const rangeLabel =
+  firstMonth.slice(0, 4) === lastMonth.slice(0, 4)
+    ? `${firstMonth.slice(0, 4)}.${firstMonth.slice(5, 7)}–${lastMonth.slice(5, 7)}`
+    : `${firstMonth}–${lastMonth}`;
 ---
 
 <section class="hero" data-enter aria-labelledby="heroTitle">
@@ -83,9 +92,9 @@ const milk = gugas.find((guga) => guga.id === "milk")!;
     </figure>
 
     <div class="hero__facts">
-      <div><span>收录</span><strong>3 只咕嘎</strong></div>
-      <div><span>停更</span><strong>2026.09–10</strong></div>
-      <div><span>毕业于</span><strong>2026.10.23</strong></div>
+      <div><span>收录</span><strong>{gugas.length} 只咕嘎</strong></div>
+      <div><span>停更</span><strong>{rangeLabel}</strong></div>
+      <div><span>毕业于</span><strong>{lastGuga.dateLabel}</strong></div>
     </div>
     </div>
   </div>

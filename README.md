@@ -57,11 +57,17 @@ npm run preview   # 预览 dist/ 里的构建结果
 
 | 档案名 | 原地 | 状态 | 毕业时间 | 最后的身影 |
 | --- | --- | --- | --- | --- |
+| 也野小企鹅 | [爱睡觉的也野](https://space.bilibili.com/3546831902477235) | 停更 | 2026.06.30 | [BV1gSTg6NE3N](https://www.bilibili.com/video/BV1gSTg6NE3N/) |
+| 小企鹅咕嘎 | [咕嘎_小企鹅](https://space.bilibili.com/2035222731) | 停更 | 2026.06.30 | [BV1fYKS6sE6W](https://www.bilibili.com/video/BV1fYKS6sE6W/) |
+| 工钢咕嘎 | [妈妈的kiss](https://space.bilibili.com/10245587) | 停更 | 2026.07.02 | [BV1uHTq6uETQ](https://www.bilibili.com/video/BV1uHTq6uETQ/) |
+| 潇潇小咕嘎 | [潇潇-咕咕嘎嘎](https://space.bilibili.com/3546800237578685) | 停更 | 2026.07.23 | [BV1jUg26pEHW](https://www.bilibili.com/video/BV1jUg26pEHW/) |
+| 咕嘎先生 | [咕咕嘎嘎的鹅毛](https://space.bilibili.com/3706954010593410) | 停更 | 2026.07.24 | [BV1mXg66sEx6](https://www.bilibili.com/video/BV1mXg66sEx6/) |
 | 奶瓶小咕嘎 | [我的猫叫缘缘](https://space.bilibili.com/2061750064) | 停更 | 2026.09.04 | [BV1y5ti62EVh](https://www.bilibili.com/video/BV1y5ti62EVh/) |
-| 小蓝嘎 | [布鲁小嘎嘎](https://space.bilibili.com/558382170) | 停更 | 2026.10.20 | [BV1gcnF6NEAC](https://www.bilibili.com/video/BV1gcnF6NEAC/) |
 | 咕嘎师傅 | [StaySafeForever](https://space.bilibili.com/485520855) | 停更 | 2026.10.23 | [BV1dSny6uExs](https://www.bilibili.com/video/BV1dSny6uExs/) |
 
-这里的「毕业」主要指账号停更，不涉及 UP 主的个人状况。毕业时间以告别作品的发布日为准。如果其中一只复更，会从这里移出。
+这里的「毕业」主要指账号停更，不涉及 UP 主的个人状况。毕业时间以告别作品或停更通知的发布日为准。如果其中一只复更，会从这里移出。
+
+2026 年 12 月复核时发现，小蓝嘎（布鲁小嘎嘎）在告别作品之后仍在持续更新，因此已从档案移出。标题里写「停更」「再见」但账号仍在更新的，也不收录。
 
 ## 添加或修改一只咕嘎
 

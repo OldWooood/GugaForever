@@ -97,7 +97,7 @@ npm run build
 ## PR 标题示例
 
 - `Add StaySafeForever to the archive`
-- `Fix 小蓝嘎 graduation date`
+- `Fix 奶瓶小咕嘎 graduation date`
 - `Remove active creator from stopped archive`
 - `Update font subset and README`
 
@@ -107,6 +107,7 @@ npm run build
 - 不要提交 `.astro/`、`node_modules/`、`dist/`、`.DS_Store`、临时截图或本地服务器日志。
 - 不要把仍在更新的账号写进停更档案。
 - 不要把「系列完结」当成「账号停更」。
+- 不要只看标题里的「停更」「再见」：先核对账号在那之后有没有继续投稿，玩梗或剧情向的告别不算停更。
 - 如果改了数据，记得同步 README。
 
 如果拿不准某只咕嘎算不算停更，先开 Issue 讨论，不要直接改主分支。

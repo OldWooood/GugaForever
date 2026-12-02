@@ -7,7 +7,7 @@ export const SITE = {
   description: "只收已经确认停更的 B站咕嘎：Ta们的特点、原地、毕业时间和最后留下的影片。",
   repoUrl: "https://github.com/OldWooood/GugaForever",
   contributingUrl: "https://github.com/OldWooood/GugaForever/blob/main/CONTRIBUTING.md",
-  updatedLabel: "2026.10.24"
+  updatedLabel: "2026.12.02"
 } as const;
 
 export const STATUS_FILTERS = [
